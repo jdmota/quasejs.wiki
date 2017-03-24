@@ -86,7 +86,7 @@ npm install @quase/PACKAGE
 
 **What name is that?**
 
-`Quase` means `almost` in portuguese. The idea came because I wanted this to include "almost everything" :smile:
+`Quase` means `almost` in portuguese. The idea came because I wanted this to include "almost everything" 😄 
 
 **One more framework?!**
 
@@ -94,5 +94,5 @@ Probably I'm trying to do something impossible: build the "ultimate framework" w
 
 But I'm building this to learn and also to use it personally. I also imagined that this could be in same way useful for other people.
 
-Feel free to use it, or not use it :smile:
+Feel free to use it, or not use it 😄 
 
