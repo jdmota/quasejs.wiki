@@ -17,7 +17,7 @@ The purpose of QuaseJS is to include various packages, smaller ones or bigger on
 
 If you think I've failed to follow these goals, feel free to file an issue describing exactly what you think should be changed. Thanks!
 
-## :construction: This is a work in progress. Some modules listed here are not yet fully implemented. :construction:
+## 🚧  This is a work in progress. Some modules listed here are not yet fully implemented. 🚧 
 
 ## Features and available modules
 
