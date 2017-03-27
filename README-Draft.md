@@ -6,18 +6,18 @@ The purpose of QuaseJS is to include various packages, smaller ones or bigger on
 
 ## Goals
 
-- Simple API's that are easy to learn and to build on top without much overhead
+- Have simple API's that are easy to learn and to build on top
 - Let you use only what you want and make it work side-by-side with other libraries
 - Be easy to install
 - Be modular
 - Be able to use multiple modules together
 - Make it work in both nodejs and browser
-- Fast and low-memory consumer for mobile
-- Don't "reinvent the wheel" 😄 
+- Fast and low-memory consumer
+- Don't "reinvent the wheel" :smile:
 
 If you think I've failed to follow these goals, feel free to file an issue describing exactly what you think should be changed. Thanks!
 
-## 🚧  This is a work in progress. Some modules listed here are not yet fully implemented. 🚧 
+## :construction: This is a work in progress. Some modules listed here are not yet fully implemented. :construction:
 
 ## Features and available modules
 
@@ -86,13 +86,18 @@ npm install @quase/PACKAGE
 
 **What name is that?**
 
-`Quase` means `almost` in portuguese. The idea came because I wanted this to include "almost everything" 😄 
+`Quase` means `almost` in portuguese. The idea came because I wanted this to include "almost everything" :smile:
 
 **One more framework?!**
 
-Probably I'm trying to do something impossible: build the "ultimate framework" with "almost everything", and maybe I'm repeting work that was already done.
+I would not call this a framework, I suppose.
 
-But I'm building this to learn and also to use it personally. I also imagined that this could be in same way useful for other people.
+This is just a project with many modules that end up being reused in various places, so I thought it would be easier to have them in just one repository. :smile:
 
-Feel free to use it, or not use it 😄 
+**Why implement things that already exist?**
 
+I'm building this to learn and also to use it personally. I also imagined that this could be in some way useful for other people.
+
+Maybe some of these concepts already exist but, sometimes, I want something a little different, so I ended up doing my own implementation.
+
+I will try to keep this project modular and reuse other modules that already exist as much as possible.
