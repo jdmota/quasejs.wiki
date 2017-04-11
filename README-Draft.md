@@ -35,14 +35,6 @@ Wrappers around the functions from the Node's FS module and other additional too
 
 Uses promises.
 
-**Iterable and AsyncIterable**
-
-Tools to work with iterables (objects that follow the [iterable protocol](https://developer.mozilla.org/pt-PT/docs/Web/JavaScript/Reference/Iteration_protocols)).
-
-**Observable**
-
-An implementation of the Observable proposal and some other features.
-
 **Pathname**
 
 Allows you to resolve, normalize and match pathnames.
