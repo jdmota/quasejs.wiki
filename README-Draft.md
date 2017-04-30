@@ -13,11 +13,11 @@ The purpose of QuaseJS is to include various packages, smaller ones or bigger on
 - Be able to use multiple modules together
 - Make it work in both nodejs and browser
 - Fast and low-memory consumer
-- Don't "reinvent the wheel" :smile:
+- Don't "reinvent the wheel" 😄 
 
 If you think I've failed to follow these goals, feel free to file an issue describing exactly what you think should be changed. Thanks!
 
-## :construction: This is a work in progress. Some modules listed here are not yet fully implemented. :construction:
+## 🚧  This is a work in progress. Some modules listed here are not yet fully implemented. 🚧 
 
 ## Features and available modules
 
@@ -31,19 +31,11 @@ An implementation of NodeJS's `events` module that also works on the browser.
 
 **FS**
 
-Wrappers around the functions from the Node's FS module and other additional tools to make your life easier.
-
-Uses promises.
+fs-extra + additional tools to make your life easier. Has support for promises.
 
 **Pathname**
 
 Allows you to resolve, normalize and match pathnames.
-
-**Promise**
-
-A complete Promise polyfill.
-
-It also emits `unhandledRejection/rejectionHandled` events on NodeJS and `unhandledrejection/rejectionhandled` events on the Browser.
 
 **Router/BrowserRouter**
 
@@ -52,10 +44,6 @@ For creating routers in NodeJS or in the browser with the History API.
 **Unit**
 
 A unit testing library.
-
-**Utilities**
-
-Includes a lot of useful functions: assign, keys, isEqual, isObject, etc...
 
 **Structures**
 
@@ -84,7 +72,7 @@ npm install @quase/PACKAGE
 
 I would not call this a framework, I suppose.
 
-This is just a project with many modules that end up being reused in various places, so I thought it would be easier to have them in just one repository. :smile:
+This is just a project with many modules that end up being reused in various places, so I thought it would be easier to have them in just one repository. 😄 
 
 **Why implement things that already exist?**
 
