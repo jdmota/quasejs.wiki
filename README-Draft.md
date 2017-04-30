@@ -27,7 +27,7 @@ It's a bundler with easy configuration and good performance.
 
 **EventEmitter**
 
-An implementation of NodeJS's `events` module that also works on the browser.
+NodeJS's `events` module that also works on the browser.
 
 **FS**
 
