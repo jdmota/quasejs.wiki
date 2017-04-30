@@ -45,10 +45,6 @@ For creating routers in NodeJS or in the browser with the History API.
 
 A unit testing library.
 
-**Structures**
-
-Includes a lot of different structures, mutable or immutable ones.
-
 **View**
 
 - Create user interfaces with declarative templates.
