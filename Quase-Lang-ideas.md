@@ -107,7 +107,10 @@ Just some random ideas that pop up in my head or concepts that I find.
   - See what affects what
   - If the same kind of data is used in one place and what kind of optimizations can be made in that scenario
   - Example: to be able to use something like JSX to create a DOM element, and have the compiler just find out what EXACTLY will change if a certain variable changes value.
-  - Example: Optimized databases or data structures for certain queries. There is a query that is asked a lot of times, have a tool that automatically caches the result and when something that the query depends on changes, the query result is updated
+- Optimized databases or data structures for certain queries.
+  - If a query is used a lot, cache the result and when something that the query depends on changes, invalidate that cache
+  - Have a tool that automatically creates auxiliary data structures and keeps consistency between everything
+    - Example: if we have a user database, and we need to ask what user has a certain phone number, it might be useful to keep a map from phone number to user.
 - Optimize initial load.
   - Initial memory snapshot.
 - Removal of dead code
